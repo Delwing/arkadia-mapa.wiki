@@ -2,6 +2,12 @@
 - konto na Github z dostępem do tego repozytorium (https://github.com/signup)
 - plugin https://github.com/Delwing/arkadia-crowdmap
 
+## Edycja w skrócie
+* `/_mapup`
+* wprowadzamy zmiany 
+* `/zapisz_mape`
+
+---
 ## Pierwsze użycie
 
 Przy pierwszym użyciu pojawi się kod, który pozwoli powiązać instalacje skryptu z kontem Github
